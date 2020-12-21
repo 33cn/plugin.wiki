@@ -1,20 +1,17 @@
 Welcome to the plugin wiki!
 
-1 钱包相关接口使用教程
+### 钱包相关接口使用教程
 
-[全面了解Chain33钱包](https://github.com/33cn/plugin/wiki/%E5%85%A8%E9%9D%A2%E4%BA%86%E8%A7%A3Chain33%E9%92%B1%E5%8C%85)
-[什么是钱包空投账户](https://github.com/33cn/plugin/wiki/%E4%BB%80%E4%B9%88%E6%98%AF%E9%92%B1%E5%8C%85%E7%A9%BA%E6%8A%95%E8%B4%A6%E6%88%B7)
+[Chain33钱包](https://github.com/33cn/plugin/wiki/Chain33%E9%92%B1%E5%8C%85)
 
-2 交易相关接口
+[钱包空投账户](https://github.com/33cn/plugin/wiki/%E9%92%B1%E5%8C%85%E7%A9%BA%E6%8A%95%E8%B4%A6%E6%88%B7)
 
 
-2.0 构造主链交易和平行链交易的区别，以及注意事项@bangzhu
+### 交易相关接口
 
-2.1 构造主链token，平行链token的方法@bangzhu
+[创建免手续费交易](https://github.com/33cn/plugin/wiki/%E5%88%9B%E5%BB%BA%E5%85%8D%E6%89%8B%E7%BB%AD%E8%B4%B9%E4%BA%A4%E6%98%93)
 
-2.2 构造一个不用手续费的交易 @bangzhu
-
-2.3 使用币：币的流转和交换 @linj
+[币的流转和交换](https://github.com/33cn/plugin/wiki/%E5%B8%81%E7%9A%84%E6%B5%81%E8%BD%AC%E5%92%8C%E4%BA%A4%E6%8D%A2)
 
 2.4 使用币：主链资产和平行链资产交换和使用 @linj
 
