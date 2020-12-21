@@ -2,7 +2,7 @@ Welcome to the plugin wiki!
 
 ### 钱包相关接口使用教程
 
-[Chain33钱包](https://github.com/33cn/plugin/wiki/Chain33%E9%92%B1%E5%8C%85)
+* [Chain33钱包](https://github.com/33cn/plugin/wiki/Chain33%E9%92%B1%E5%8C%85)
 
 [钱包空投账户](https://github.com/33cn/plugin/wiki/%E9%92%B1%E5%8C%85%E7%A9%BA%E6%8A%95%E8%B4%A6%E6%88%B7)
 
